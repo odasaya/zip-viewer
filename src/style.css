@@ -1,0 +1,104 @@
+@charset "UTF-8"
+/* ページ全体の余白をゼロに */
+* {
+  margin: 10px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Luckiest Guy", cursive;
+}
+
+
+.header {
+  display: flex;           /* フレックスボックス */
+  text-align: center;
+  flex-direction: column;   /* 縦方向に並べる */
+  position: fixed;      /* ヘッダーを固定 */
+  top: 0;               /* ページの上にくっつける */
+  left: 0;
+  width: 100%;          /* 横いっぱいに広げる */
+  background-color: #7B3B4B;  /* 背景色 */
+  color: #A8BBBF;         /* 文字色 */
+  padding: 10px;
+  z-index: 3;        
+  font-size: 30px;
+}
+
+#about, #works {
+  scroll-margin-top: 220px;
+}
+
+.cross-wrap {
+  position: relative;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.introduce {
+  column-count: 2;
+  margin: 20% 70px 0 70px;
+  column-gap: 50px;
+  font-size: 50px;
+  line-height: 1.8;
+  z-index: 1;
+    font-family: "Zen Old Mincho", serif;
+}
+
+
+.my-illastration {
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  transform: translate(-50%,-50%);
+  width: 500px;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.9;
+}
+
+
+
+
+.menu-link {
+  color: gray;      
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu-link:hover {
+  color: #A8BBBF;
+}
+
+.page h2 {
+  text-align: center;
+  font-family: "Luckiest Guy", cursive;
+  margin-top: 0%;
+  margin-bottom: 10px;
+  text-decoration-line: underline;
+}
+
+.page {
+  height: 100vh;        /* 画面の高さと同じにする */
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+}
+
+.history {
+    margin:5px 70px 0 70px;
+     font-size: 20px;
+}
+
+.coupany {
+    margin:5px 70px 0 70px;
+   font-size: 20px;
+   font-weight: bold;
+}
